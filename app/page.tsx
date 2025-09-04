@@ -1,22 +1,27 @@
-
-import Container from '@/components/common/Container'
-import HeroSearch from '@/components/home/HeroSearch'
-import ShowCard from '@/components/shows/ShowCard'
+import Container from "@/components/common/Container";
+import { FilterSidebar } from "@/components/home/Filters";
+import HeroSearch from "@/components/home/HeroSearch";
+import { ShowsGrid } from "@/components/home/ShowsGrid";
 
 export default async function Home() {
-    const dummyShows = Array.from({ length: 6 }).map((_, i) => ({
-        title: `Open Mic Night ${i + 1}`,
-        date: 'Fri, 18 Aug',
-        venue: 'Laugh Factory, Long Beach, USA',
-        imageUrl: '/placeholder.png',
-    }))
+  return (
+    <div>
+      {/* <HeroSearch /> */}
+      <Container>
+        <div className="relative min-h-screen bg-gray-900 text-white z-10">
+          <div className="flex">
+            {/* Filter Sidebar */}
+            <div className="w-80 flex-shrink-0">
+              <FilterSidebar />
+            </div>
 
-    return (
-        <div>
-            <HeroSearch />
-            <Container>
-                <div></div>
-            </Container>
+            {/* Main Content */}
+            <div className="flex-1 p-6">
+              <ShowsGrid />
+            </div>
+          </div>
         </div>
-    )
+      </Container>
+    </div>
+  );
 }
