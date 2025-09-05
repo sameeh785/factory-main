@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { Grid, List, ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 
 export function ShowsGrid() {

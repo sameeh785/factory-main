@@ -1,9 +1,9 @@
 import Container from "@/components/common/Container";
 import { FilterSidebar } from "@/components/home/Filters";
 import HeroSearch from "@/components/home/HeroSearch";
-import { ShowsGrid } from "@/components/home/ShowsGrid";
+import Shows from "@/components/home/Shows";
 
-export default async function Home() {
+export default async function Home() {  
   return (
     <div>
       {/* <HeroSearch /> */}
@@ -24,32 +24,7 @@ export default async function Home() {
               <FilterSidebar />
             </div>
             {/* Main Content */}
-            <div className="flex-1">
-              <div className="flex justify-between">
-                <div className="text-[20px] font-bold">
-                  Popular Comedy Shows
-                </div>
-
-                  <div className="rounded-[5px] bg-[linear-gradient(256.36deg,#FFFFFF_14.43%,rgba(153,153,153,0)_45.77%,#999999_87.58%)] p-[0.5px]">
-                  <div className="bg-secondary-300 flex items-center gap-2 pl-[13px] pr-[3px] py-[4px] rounded-[5px]">
-                  <img
-                      src="/list.svg"
-                      alt="List"
-                      className="w-[24px] h-[13px]"
-                    />
-                    <div className="border border-[0.5] border-white py-[2px] px-[8px] rounded-[5px] bg-gradient-to-b from-[#FE250C] to-[#F88F14]">
-                      <img
-                        src="/grid.svg"
-                        alt="Grid"
-                        className="w-[24px] h-[24px]"
-                      />
-                    </div>
-                  </div>
-                  </div>
-           
-              </div>
-              <ShowsGrid />
-            </div>
+            <Shows />
           </div>
         </div>
       </Container>
