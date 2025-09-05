@@ -4,19 +4,18 @@ import Button from '@/components/common/Button'
 
 const HeroSearch: React.FC = () => {
   return (
-    <section className="relative mb-10 bg-gradient-to-br from-secondary-900 via-secondary-800 to-secondary-900">
-      <Container className="relative py-14 text-center text-white">
-        <h1 className="mb-2 text-3xl font-bold md:text-4xl">Discover Comedy Shows</h1>
-        <p className="mb-6 text-white/80">Ready to laugh out loud? Grab your comedy show tickets now!</p>
-        <div className="mx-auto grid max-w-3xl grid-cols-1 gap-2 rounded-lg bg-white p-2 text-left text-secondary-700 shadow md:grid-cols-5">
-          <input className="col-span-2 rounded border border-secondary-200 px-3 py-2 text-sm outline-none" placeholder="Location" />
-          <input className="rounded border border-secondary-200 px-3 py-2 text-sm outline-none" placeholder="Date" />
-          <input className="rounded border border-secondary-200 px-3 py-2 text-sm outline-none" placeholder="Comedy Club" />
-          <input className="rounded border border-secondary-200 px-3 py-2 text-sm outline-none" placeholder="Comedians" />
-          <Button className="col-span-1 md:col-span-1">Search</Button>
+      <Container className="relative py-[27px] border-b-[1px] border-secondary-900 !px-0 h-[392px]">
+        <div className='mt-[71px]'>
+        <p className="font-bold text-[42px]">Discover Comedy Shows</p>
+        <p className="text-[16px] mt-[8px]">Ready to laugh out loud? Grab your comedy show tickets now!</p>
+        </div>
+        <div className='grid grid-cols-4 gap-[20px] mt-[95px]'>
+          <div className='flex flex-col py-[22px] px-[20px] bg-white rounded-[7px] h-[78px]'>
+          <label className='text-[16px] font-semibold bg-gradient-to-b from-[#FE250C] to-[#F88F14] bg-clip-text text-transparent'>Location</label>
+          <input className="outline-none text-[12px] font-semibold border-none " placeholder="Search city or venue" />
+          </div>
         </div>
       </Container>
-    </section>
   )
 }
 

@@ -42,7 +42,7 @@ const Footer: React.FC = () => {
 
   ]
   return (
-    <footer>
+    <footer className='my-[27px]'>
       <Container className="py-[25px] px-[35px] h-[100px] flex justify-between items-center text-white bg-secondary-600 rounded-[5px] border border-secondary-300">
         <div className={`font-bold text-[16px] flex items-center h-full ${roboto.className}`}><div>Copyright © 2025 Grand Tix. All Rights Reserved.</div></div>
         <div className='flex justify-end gap-x-[17px] flex-wrap max-w-[641px]'>

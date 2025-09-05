@@ -5,17 +5,7 @@ import Image from 'next/image'
 import {SearchIcon} from 'lucide-react'
 const Header: React.FC = () => {
   return (
-    <header className="sticky top-0 z-40 w-full bg-transparent">
-       <div
-        style={{
-          backgroundImage:
-            "linear-gradient(90deg, #050B0D 0%, rgba(5, 11, 13, 0) 100%), linear-gradient(270deg, #050B0D 0%, rgba(5, 11, 13, 0) 100%), linear-gradient(0deg, #050B0D 0%, rgba(5, 11, 13, 0) 100%), url(/banner.svg)",
-          backgroundRepeat: 'no-repeat, no-repeat, no-repeat, no-repeat',
-          backgroundSize: '361px 100%, 361px 100%, 100% 361px, cover',
-          backgroundPosition: 'left top, right top, center bottom, center',
-        }}
-        className='w-full h-[670px] bg-cover bg-center absolute top-0 left-0 z-[-1]'
-      ></div>
+    <header className="z-40 w-full bg-transparent">
       <Container className="flex items-center justify-between h-[83px] border-b border-secondary-900">
         <div className='flex gap-[33px] items-center'>
         <Link href="/" className="flex items-center gap-2">
