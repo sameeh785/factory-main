@@ -4,7 +4,7 @@ import { Filter } from "lucide-react"
 
 export function FilterSidebar() {
   return (
-    <div className="bg-secondary-600 px-[13px] py-[20.5px]  border-[0.5px] border-secondary-900 rounded-[5px] w-[260px]">
+    <div className="bg-secondary-600 px-[13px] py-[20.5px]  border-[0.5px] border-secondary-900 rounded-[5px] w-full md:w-[260px]">
       {/* Filters */}
       <Accordion type="multiple">
         {/* Date Filter */}

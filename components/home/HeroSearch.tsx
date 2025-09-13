@@ -46,12 +46,14 @@ const HeroSearch: React.FC = () => {
   ]
 
   return (
-    <Container className="relative py-[27px] border-b-[1px] border-secondary-900 !px-0 h-[392px]">
-      <div className="mt-[71px]">
-        <p className="font-bold text-[42px]">Discover Comedy Shows</p>
-        <p className="text-[16px] mt-[8px]">Ready to laugh out loud? Grab your comedy show tickets now!</p>
+    <Container className="lg:px-[0px] relative py-6 md:py-8 lg:py-[27px] border-b border-gray-200 min-h-[300px] md:min-h-[350px] lg:h-[392px] max-w-7xl bg-black">
+      <div className="mt-8 md:mt-12 lg:mt-[71px]">
+        <p className="font-bold text-2xl md:text-3xl lg:text-[42px] text-balance text-white">Discover Comedy Shows</p>
+        <p className="text-sm md:text-base lg:text-[16px] mt-2 lg:mt-[8px] text-gray-300">
+          Ready to laugh out loud? Grab your comedy show tickets now!
+        </p>
       </div>
-      <div className="grid grid-cols-4 gap-[20px] mt-[95px]">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 lg:gap-[20px] mt-8 md:mt-16 lg:mt-[95px]">
         <Dropdown
           label="Location"
           placeholder="Search city or venue"
