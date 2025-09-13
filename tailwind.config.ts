@@ -21,6 +21,8 @@ const config: Config = {
         },
         secondary: {
           DEFAULT: '#111827',
+          10: '#999999',
+          30: '#222222',
           40: '#9A9A9A',
           50: '#88898A',
           60: '#CACACA',

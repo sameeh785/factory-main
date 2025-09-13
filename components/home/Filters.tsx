@@ -12,9 +12,9 @@ export function FilterSidebar() {
           <AccordionTrigger className="text-white hover:text-gray-300 pb-3 pt-0 ">
             <div className="flex items-center justify-between w-full">
               <span className="text-[12px] font-medium ml-[14px]">Date</span>
-              <Button variant="ghost" size="sm" className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
+              <div className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
                 Clear
-              </Button>
+                </div>
             </div>
           </AccordionTrigger>
           <AccordionContent className="space-y-2 pt-2">
@@ -37,9 +37,9 @@ export function FilterSidebar() {
           <AccordionTrigger className="text-white hover:text-gray-300 py-3">
             <div className="flex items-center justify-between w-full">
               <span className="text-[12px] font-medium ml-[14px]">Clubs</span>
-              <Button variant="ghost" size="sm" className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
+              <div className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
                 Clear
-              </Button>
+              </div>
             </div>
           </AccordionTrigger>
           <AccordionContent className="space-y-2 pt-2">
@@ -75,9 +75,9 @@ export function FilterSidebar() {
           <AccordionTrigger className="text-white hover:text-gray-300 py-3">
             <div className="flex items-center justify-between w-full">
               <span className="text-[12px] font-medium ml-[14px]">Language</span>
-              <Button variant="ghost" size="sm" className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
+              <div className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
                 Clear
-              </Button>
+              </div>
             </div>
           </AccordionTrigger>
           <AccordionContent className="space-y-2 pt-2">
@@ -101,9 +101,9 @@ export function FilterSidebar() {
           <AccordionTrigger className="text-white hover:text-gray-300 py-3">
             <div className="flex items-center justify-between w-full">
               <span className="text-[12px] font-medium ml-[14px]">Price</span>
-              <Button variant="ghost" size="sm" className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
+              <div className="text-secondary-70 text-[10px] hover:text-white h-auto p-0">
                 Clear
-              </Button>
+              </div>
             </div>
           </AccordionTrigger>
           <AccordionContent className="space-y-2 pt-2">
